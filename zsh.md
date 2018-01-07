@@ -28,7 +28,7 @@ Taken from this [Cheatsheet](https://github.com/robbyrussell/oh-my-zsh/wiki/Chea
 
 ### [git](https://github.com/robbyrussell/oh-my-zsh/wiki/Plugin:git)
 Some aliases for easier git management.  
-`grt` - `cd $(git rev-parse --show-toplevel || echo ".")  
+`grt` - `cd $(git rev-parse --show-toplevel || echo ".")`  
 `gcsm` - `git commit -s -m`  
 `gp` - `git push`  
 
