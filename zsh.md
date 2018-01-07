@@ -1,5 +1,5 @@
 # Z shell
-An introduction to my [Z shell](zsh.sourceforge.net) configuration.
+An introduction to my [Z shell](http://zsh.sourceforge.net) configuration.
 
 ## Oh My Zsh
 **Most the magic comes from [this](https://github.com/robbyrussell/oh-my-zsh) "great open source, community-driven framework".**
@@ -24,7 +24,7 @@ plugins=(
 ```
 
 ## [Plugins](https://github.com/robbyrussell/oh-my-zsh/wiki/Plugins)
-Taken from this [Cheatsheet](https://github.com/robbyrussel/oh-my-zsh/wiki/Cheatsheet)
+Taken from this [Cheatsheet](https://github.com/robbyrussell/oh-my-zsh/wiki/Cheatsheet)
 
 ### [git](https://github.com/robbyrussell/oh-my-zsh/wiki/Plugin:git)
 
@@ -62,10 +62,16 @@ Possible websearches are:
 Examples:
 
 Search for oh-my-zsh on Google:
-```google oh-my-zsh```
+```
+google oh-my-zsh
+```
 
 Search for "github education" on DuckDuckGo:
-```ddg github education
+```
+ddg github education
+```
 
 Search for reddit on startpage:
-```sp reddit```
+```
+sp reddit
+```
