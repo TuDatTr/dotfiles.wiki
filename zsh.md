@@ -12,7 +12,7 @@ With `ZSH_THEME` the theme is chosen. The chosen theme has to be in the folder ~
 HIST_STAMPS="yyyy.mm.dd"
 
 `plugins` contains a list of chosen plugins. These are located in ~/.oh-my-zsh/plugins.  
-For more information, see the [plugins](./#plugins) section.
+For more information, see the [plugins](./zsh#plugins) section.
 ```
 plugins=(
 	git
@@ -22,3 +22,13 @@ plugins=(
 	web-search
 )
 ```
+
+## Plugins
+
+### git
+
+### history
+
+### wd
+
+### web-search
