@@ -1,5 +1,5 @@
 # Z shell
-An introduction to my Z shell config.
+An introduction to my Z shell configuration.
 
 ## Oh My Zsh
 **Most the magic comes from this "great open source, community-driven framework".**
