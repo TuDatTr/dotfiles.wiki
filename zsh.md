@@ -27,11 +27,15 @@ plugins=(
 Taken from this [Cheatsheet](https://github.com/robbyrussell/oh-my-zsh/wiki/Cheatsheet)
 
 ### [git](https://github.com/robbyrussell/oh-my-zsh/wiki/Plugin:git)
+Some aliases for easier git management.  
+`grt` - `cd $(git rev-parse --show-toplevel || echo ".")  
+`gcsm` - `git commit -s -m`  
+`gp` - `git push`  
 
 ### [history](https://github.com/robbyrussell/oh-my-zsh/wiki/Plugins#history)
 Some aliases for zsh history.
 
-`h` - same as `history`
+`h` - same as `history`  
 `hsi` - same as `history | grep`
 
 ### [wd](https://github.com/mfaerevaag/wd)
