@@ -30,7 +30,8 @@ Taken from this [Cheatsheet](https://github.com/robbyrussell/oh-my-zsh/wiki/Chea
 Some aliases for easier git management.  
 `grt` - `cd $(git rev-parse --show-toplevel || echo ".")`  
 `gcsm` - `git commit -s -m`  
-`gp` - `git push`  
+`ggpnp` - `git pull origin $(current_branch) && git push origin $(current_branch)`  
+
 
 ### [history](https://github.com/robbyrussell/oh-my-zsh/wiki/Plugins#history)
 Some aliases for zsh history.
